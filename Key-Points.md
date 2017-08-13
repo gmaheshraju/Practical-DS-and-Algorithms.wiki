@@ -4,4 +4,4 @@ Welcome to the Practical-DS-and-Algorithms wiki!
 
 * Java objects always execute methods based on **TYPE**.
 
-* In reality object is just a variable at compile time,and only at run time actual object will get created
+* In reality object is just like variable, at run time actual object will get created
